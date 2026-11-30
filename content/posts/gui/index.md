@@ -1,7 +1,7 @@
 +++
 title = "gui框架收集"
 date = "2026-05-22"
-lastmod = "2026-10-30"
+lastmod = "2026-11-30"
 description = "关于各种语言的gui 框架收集"
 tags = ["gui"]
 categories = ["gui框架"]
@@ -107,8 +107,12 @@ Go 绑定 Lazarus 的 LCL，用的是系统原生控件，不是自绘。Windows
 纯 Go、不用 cgo。界面用 OpenGL 自绘，风格接近现代 Web（圆角、渐变、阴影、flex 布局），也可以另带一个系统 WebView。MIT。
 文章推荐：[Go-Gui:一套 无限接近 现代化UI的 GPU绘制界面组件框架](https://juejin.cn/post/7701703182474248211?share_token=8ca0fdb2-0a38-4315-9a74-ef5f3c834092)
 
-[nsgo](https://nsgo.dev)
+[nsgo](https://nsgo.dev/zh/)
 用 Go 写界面，各平台用自己的原生控件画，不嵌浏览器，也不自绘。iOS、macOS、Android、Windows、Linux、网页都有，鸿蒙目前是预览。微信、QQ、支付宝、抖音小程序在试验阶段，包不能超过 2 MB。组件也能用 TSX 写。2026 年 10 月才起步。Apache-2.0。
+
+[goui](https://github.com/golang-gui/goui)
+![goui](./images/gogui.png)
+纯 Go 的声明式桌面界面，不用 cgo，也不嵌浏览器。窗口是系统原生的，绘制走 Direct2D、OpenGL 或软件渲染。Windows、macOS、Linux。目前还是 v0.x。MIT。
 
 ## dart gui 框架
 - [flutter](https://flutter.dev/)
