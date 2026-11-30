@@ -1,12 +1,11 @@
 +++
-title = "gui框架收集"
-date = "2026-05-22"
-lastmod = "2026-11-30"
-description = "关于各种语言的gui 框架收集"
-tags = ["gui"]
-categories = ["gui框架"]
+date = '2026-05-22T00:00:00+08:00'
 draft = false
-type = "post"
+title = 'gui框架收集'
+lastmod = '2026-11-30T00:00:00+08:00'
+description = '关于各种语言的gui 框架收集'
+tags = ['gui']
+type = 'post'
 +++
 
 ## c gui 框架
@@ -115,12 +114,8 @@ Go 绑定 Lazarus 的 LCL，用的是系统原生控件，不是自绘。Windows
 纯 Go 的声明式桌面界面，不用 cgo，也不嵌浏览器。窗口是系统原生的，绘制走 Direct2D、OpenGL 或软件渲染。Windows、macOS、Linux。目前还是 v0.x。MIT。
 
 ## dart gui 框架
-- [flutter](https://flutter.dev/)
-
-### dart 推荐
-| 推荐框架 | 理由 |
-|---|---|
-| **Flutter** | 全平台覆盖（iOS/Android/Web/Windows/macOS/Linux），Material Design 3 原生级美观，自研 Skia/Impeller 渲染引擎，Dart 语言丝滑热重载，Google 官方维护生态最强 |
+[flutter](https://flutter.dev/)
+全平台覆盖 iOS、Android、Web、Windows、macOS、Linux。Material Design 3，自研 Skia/Impeller 渲染，Dart 热重载，Google 官方维护。
 
 ## 前端 gui 框架
 [electron](https://www.electronjs.org/zh/docs/latest/)

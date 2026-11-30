@@ -1,12 +1,10 @@
 +++
-title = "机械革命键盘在 linux 下无效的问题"
-date = "2026-08-26"
-description = "关于机械革命笔记本内置键盘在 archlinux 下无效的问题解决"
-tags = ["linux"]
-categories = ["linux生存日记"]
-image = "keychron.png"
+date = '2026-08-26T00:00:00+08:00'
 draft = false
-type = "post"
+title = '机械革命键盘在 linux 下无效的问题'
+description = '关于机械革命笔记本内置键盘在 archlinux 下无效的问题解决'
+tags = ['linux']
+type = 'post'
 +++
 
 ## 根本原因

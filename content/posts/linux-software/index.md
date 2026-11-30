@@ -1,13 +1,11 @@
 +++
-title = "archlinux常用软件推荐"
-date = "2026-10-02"
-description = "关于archlinux常用软件的安装"
-tags = ["linux"]
-categories = ["linux生存日记"]
-image = "archblack.png"
+date = '2026-10-02T00:00:00+08:00'
 draft = false
-type = "post"
-slug = "common-software"
+title = 'archlinux常用软件推荐'
+description = '关于archlinux常用软件的安装'
+tags = ['linux']
+type = 'post'
+slug = 'common-software'
 +++
 
 ## 看图软件

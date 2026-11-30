@@ -1,13 +1,11 @@
 +++
-title = "常用软件推荐"
-date = "2026-10-30"
-description = "几款在日常开发和生活中实用的开源软件推荐"
-tags = ["software"]
-categories = ["常用软件"]
-image = "index.png"
+date = '2026-10-30T00:00:00+08:00'
 draft = false
-type = "post"
-slug = "common-software-recommend"
+title = '常用软件推荐'
+description = '几款在日常开发和生活中实用的开源软件推荐'
+tags = ['software']
+type = 'post'
+slug = 'common-software-recommend'
 +++
 
 这里推荐几款我日常在用的开源软件，覆盖下载管理和数据库管理场景。

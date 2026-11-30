@@ -1,12 +1,11 @@
 +++
-title = "静态博客部署"
-date = "2026-09-04"
-description = "从域名购买、Cloudflare 托管到 Vercel 部署，一步步把静态博客上线。"
-tags = ["blog"]
-categories = ["Blog"]
+date = '2026-09-04T00:00:00+08:00'
 draft = false
-type = "post"
-slug = "blogdeploy"
+title = '静态博客部署'
+description = '从域名购买、Cloudflare 托管到 Vercel 部署，一步步把静态博客上线。'
+tags = ['blog']
+type = 'post'
+slug = 'blogdeploy'
 +++
 
 > 整体流程就三步：**买域名 → Cloudflare 托管 → Vercel 部署**。域名是门牌号，Cloudflare 管解析，Vercel 负责把博客跑起来。

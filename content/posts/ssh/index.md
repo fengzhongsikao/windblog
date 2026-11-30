@@ -1,13 +1,11 @@
 +++
-title = "ssh工具推荐"
-date = "2026-10-30"
-description = "关于ssh工具的推荐"
-tags = ["ssh"]
-categories = ["ssh工具"]
-image = "images/index.png"
+date = '2026-10-30T00:00:00+08:00'
 draft = false
-type = "post"
-slug = "ssh"
+title = 'ssh工具推荐'
+description = '关于ssh工具的推荐'
+tags = ['ssh']
+type = 'post'
+slug = 'ssh'
 +++
 ## 开源
 

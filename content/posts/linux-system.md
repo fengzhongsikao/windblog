@@ -1,13 +1,12 @@
 +++
-title = "Linux 发行版四大系列"
-date = "2026-08-31"
-lastmod = "2026-11-05"
-description = "按包管理把常见 Linux 发行版分成 Debian、红帽、SUSE、Arch 四大系列"
-tags = ["linux"]
-categories = ["linux生存日记"]
+date = '2026-08-31T00:00:00+08:00'
 draft = false
-type = "post"
-slug = "linux"
+title = 'Linux 发行版四大系列'
+lastmod = '2026-11-05T00:00:00+08:00'
+description = '按包管理把常见 Linux 发行版分成 Debian、红帽、SUSE、Arch 四大系列'
+tags = ['linux']
+type = 'post'
+slug = 'linux'
 +++
 
 > 常见发行版按包管理分成四大系列。同一系列的安装命令大体通用；换了系列，教程里的 `apt`、`dnf`、`zypper`、`pacman` 就要跟着换。

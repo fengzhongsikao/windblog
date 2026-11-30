@@ -1,12 +1,11 @@
 +++
-title = "linux系统设置"
-date = "2026-08-31"
-description = "关于 archlinux的字体,软件等设置"
-tags = ["linux"]
-categories = ["linux生存日记"]
+date = '2026-08-31T00:00:00+08:00'
 draft = false
-type = "post"
-slug = "linux-xi-tong-she-zhi"
+title = 'linux系统设置'
+description = '关于 archlinux的字体,软件等设置'
+tags = ['linux']
+type = 'post'
+slug = 'linux-xi-tong-she-zhi'
 +++
 
 刚装完 Arch Linux 后系统几乎是"裸奔"状态，本篇带你一步步把常用工具配齐。
