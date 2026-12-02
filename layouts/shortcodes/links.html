@@ -1,4 +1,4 @@
-{{- $links := where hugo.Data.links "enabled" true -}}
+{{- $links := where hugo.Data.friends "enabled" true -}}
 {{- $links = sort $links "weight" "desc" -}}
 
 {{- $tags := slice -}}

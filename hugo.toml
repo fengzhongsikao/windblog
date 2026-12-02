@@ -56,7 +56,7 @@ theme = 'paper'
     url = "/about/"
     weight = 10
   [[menu.main]]
-    identifier = "links"
+    identifier = "friends"
     name = "友链"
-    url = "/links/"
+    url = "/friends/"
     weight = 20
