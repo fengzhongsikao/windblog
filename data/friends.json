@@ -225,6 +225,15 @@
     "enabled": true
   },
   {
+    "title": "致靖",
+    "imgurl": "https://iwexe.de/avatar.webp",
+    "desc": "Go with the flow.",
+    "siteurl": "https://iwexe.de/",
+    "tags": ["Blog"],
+    "weight": 9,
+    "enabled": true
+  },
+  {
     "title": "风起导航",
     "imgurl": "https://www.windtop.top/xiao.webp",
     "desc": "风起导航",
