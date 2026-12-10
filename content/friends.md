@@ -12,10 +12,10 @@ description = "朋友们的站点"
 
 ```json
 {
-    "title": "upxuu",
-    "imgurl": "https://upxuu.com/images/me.jpg",
-    "desc": "逐光而上",
-    "siteurl": "https://upxuu.com/"
+    "title": "风起",
+    "desc": "你未看此花时，此花与汝同归于寂",
+    "site": "https://blog.windstart.top/",
+    "logo": "https://free.picui.cn/free/19515/2026/09/07/6a9e27c140a87.png"
 }
 ```
 
