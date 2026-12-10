@@ -225,6 +225,15 @@
     "enabled": true
   },
   {
+    "title": "729DHS",
+    "imgurl": "https://www.729dhs.site/img/avatar.webp",
+    "desc": "分享单片机、Linux、机器人与 RL 学习笔记和项目实践。",
+    "siteurl": "https://www.729dhs.site/",
+    "tags": ["Blog"],
+    "weight": 9,
+    "enabled": true
+  },
+  {
     "title": "致靖",
     "imgurl": "https://iwexe.de/avatar.webp",
     "desc": "Go with the flow.",
