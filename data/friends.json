@@ -234,6 +234,15 @@
     "enabled": true
   },
   {
+    "title": "Odd.G",
+    "imgurl": "https://www.3181314.xyz/assets/images/aut.webp",
+    "desc": "JLDU屋里系 / 赛博隐士 / 卧室CEO",
+    "siteurl": "https://www.3181314.xyz/",
+    "tags": ["Blog"],
+    "weight": 9,
+    "enabled": true
+  },
+  {
     "title": "风起导航",
     "imgurl": "https://www.windtop.top/xiao.webp",
     "desc": "风起导航",
